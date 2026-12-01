@@ -2,7 +2,7 @@
 
 **Principal AI Security Architect** · I build and secure agentic AI systems — threat modeling, MCP and tool-call security, non-human identity, and cloud security architecture.
 
-20+ years across national security and enterprise: offensive and defensive work for DoD, ATO and continuous monitoring for classified cloud systems, and five years as a Principal Engineer in Microsoft's Industry Solutions Engineering group, where I co-led CRISP (MCP-based threat modeling, 100+ enterprise engagements) and was security lead on HVE-Core (a 34-agent engineering platform).
+20+ years across national security and enterprise: offensive and defensive work for defense and intelligence customers, ATO and continuous monitoring for classified cloud systems, and five years as a Principal Engineer in Microsoft's Industry Solutions Engineering group, where I co-led CRISP (MCP-based threat modeling, 100+ enterprise engagements) and was security lead on HVE-Core (a 34-agent engineering platform).
 
 ---
 
